@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+type: software
+title: "LVR Theorem: Topological Fingerprints of Crystallographic Root Systems"
+authors:
+  - family-names: Stevens
+    given-names: Aaron A.
+    email: contact@chaosdriven.tech
+    affiliation: "Chaos Driven Technologies"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+date-released: 2026-04-09
+version: 1.0.0
+repository-code: "https://github.com/username/lvr-theorem"
+url: "https://chaosdriven.tech"
+abstract: |
+  Computational exploration of persistent homology applied to crystallographic root systems.
+  This work investigates topological invariants of root systems via Vietoris-Rips persistent
+  homology, including classification theorems, multiplicity formulas for Betti numbers, and
+  noise robustness analysis. Results are presented as an ongoing investigation with corrected
+  formulas following systematic computational verification.
+keywords:
+  - persistent homology
+  - root systems
+  - topological data analysis
+  - crystallographic restriction
+  - computational topology
+license: MIT
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Stevens
+      given-names: Aaron A.
+  title: "Topological Fingerprints of Crystallographic Root Systems: Classification, Persistence Multiplicities, and Computational Exploration"
+  journal: "Preprint"
+  year: 2026
+  note: "Manuscript in preparation. Available as GitHub repository."
